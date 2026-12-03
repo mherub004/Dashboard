@@ -1,11 +1,35 @@
+# Environment and secrets
 .env
 .env.*
 !.env.example
+!.env.template
+.dev.vars*
+!.dev.vars.example
+secrets/
+private/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python
 __pycache__/
 *.py[cod]
 .venv/
+
+# Node / build
 node_modules/
 dist/
 .wrangler/
+
+# Local data and private admin notes
 data/
 ADMIN-ACCESS.txt
+
+# Cloud credentials
+.aws/
+.azure/
+.gcloud/
